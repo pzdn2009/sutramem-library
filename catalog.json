@@ -1,6 +1,6 @@
 {
   "protocolVersion": 1,
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-11-21",
   "books": [
     {
       "id": "mantra.shurangama.zh-hant",
@@ -91,6 +91,29 @@
           "title": "完整仪轨",
           "file": "001.txt",
           "sha256": "eabb0e05fab9d85e0615d569c395851f30269fd1b11b973f737c733a516678ef"
+        }
+      ]
+    },
+    {
+      "id": "ritual.animals-relocation.simple.zh-hans",
+      "title": "请动物搬家仪轨",
+      "shortTitle": "请动物搬家",
+      "kind": "sutra",
+      "category": "ritual",
+      "version": 1,
+      "status": "available",
+      "summary": "居家护生简易整理本，含慈悲沟通、皈依、忏悔、念佛与回向。非佛经原文或寺院专门传承，不承诺动物按期迁离。",
+      "source": "依据用户示例，经 AI 辅助整理；传统通行偈文与辅助祈愿分层标明，详见 SOURCES.md",
+      "contentBaseURL": "https://raw.githubusercontent.com/pzdn2009/sutramem-library/main/books/animals-relocation-simple/",
+      "supportsReading": true,
+      "supportsMemorization": false,
+      "supportsRecitation": true,
+      "chapters": [
+        {
+          "id": "complete-ritual",
+          "title": "完整仪轨与护生说明",
+          "file": "001.txt",
+          "sha256": "1e31ffc495c068120f7e98fc8247de558f865aa74f6d2c267feb6d15f85a8092"
         }
       ]
     }
